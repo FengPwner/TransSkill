@@ -1,6 +1,7 @@
 ---
 name: trans-skill
 description: 翻译纯文本、文档（PDF/DOCX/PPTX/XLSX/EPUB/MD/HTML）、开源项目语言文件（.po/.json/.yaml/.strings/.arb）、网页、字幕。用户说“翻译这个文件”“把这个文档翻成英文”“本地化这个项目”“translate this repo”时使用。用户只是问翻译工具推荐或要求解释外语词含义时，不要使用。
+license: MIT
 ---
 
 # TransSkill
